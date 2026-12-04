@@ -1,0 +1,10 @@
+{
+  "name": "nixguard",
+  "version": "1.2.0",
+  "description": "Read your NixGuard workspace: alerts, vulnerabilities, endpoints, SOC 2 and ISO 27001 controls and evidence.",
+  "mcpServers": {
+    "nixguard": {
+      "httpUrl": "https://app.nixguard.com/api/mcp"
+    }
+  }
+}

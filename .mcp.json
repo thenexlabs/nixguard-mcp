@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nixguard": {
+      "url": "https://app.nixguard.com/api/mcp"
+    }
+  }
+}
