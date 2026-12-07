@@ -17,6 +17,11 @@ This repository describes the hosted server. It holds no server code and nothing
 - "List critical vulnerabilities on our Windows laptops."
 - "Show high-severity alerts from the last 24 hours."
 - "Which team members haven't finished security training?"
+- "What is still open in our GovRAMP readiness program?"
+
+## Frameworks
+
+Compliance tools read programs built from NixGuard's control templates: SOC 2, ISO/IEC 27001:2022, ISO/IEC 42001:2023, HIPAA, NIST SP 800-53 Rev. 5, NIST CSF 2.0, FedRAMP Rev. 5, GovRAMP readiness, TX-RAMP readiness, GDPR, PCI DSS v4.0, CMMC 2.0 Level 2, CPCSC Level 1 self-assessment and post-quantum (PQC) readiness. Each is a control template, not the full standard. The readiness templates do not give a product a GovRAMP or TX-RAMP status. List: https://nixguard.com/frameworks
 
 ## Tools
 
