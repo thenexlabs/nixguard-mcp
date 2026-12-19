@@ -1,7 +1,7 @@
 {
   "name": "nixguard",
   "version": "1.3.0",
-  "description": "Read your NixGuard workspace: alerts, vulnerabilities, endpoints, compliance controls and evidence, fixes and what changed.",
+  "description": "Read your NixGuard workspace: alerts, vulnerabilities, endpoints, compliance controls and evidence, and fixes.",
   "mcpServers": {
     "nixguard": {
       "httpUrl": "https://app.nixguard.com/api/mcp"
