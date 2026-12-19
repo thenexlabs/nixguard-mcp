@@ -18,6 +18,11 @@ This repository describes the hosted server. It holds no server code and nothing
 - "Show high-severity alerts from the last 24 hours."
 - "Which team members haven't finished security training?"
 - "What is still open in our GovRAMP readiness program?"
+- "What changed since yesterday?"
+- "What has NixGuard done for us this month?"
+- "Are the fixes behind our SOC 2 access controls actually working?"
+- "Who are we waiting on, and for what?"
+- "How does our SOC 2 progress compare with similar companies?"
 
 ## Frameworks
 
@@ -27,14 +32,21 @@ Compliance tools read programs built from NixGuard's control templates: SOC 2, I
 
 | Area | Tools |
 |---|---|
-| Overview | `get_security_overview`, `get_workspace`, `search`, `fetch` |
+| Overview | `get_workspace`, `get_security_overview`, `get_changes_since`, `get_value_report`, `search`, `fetch` |
 | Alerts and vulnerabilities | `search_alerts`, `list_vulnerabilities` |
-| Endpoints and people | `list_endpoints`, `get_endpoint`, `list_devices`, `list_team_members` |
-| Compliance | `list_compliance_programs`, `list_controls`, `get_program_control`, `list_evidence`, `list_policies`, `get_policy` |
+| Endpoints and devices | `list_endpoints`, `get_endpoint`, `get_endpoint_details`, `get_endpoint_hardening`, `get_endpoint_script_status`, `get_pqc_readiness`, `list_devices`, `list_desktop_devices`, `list_network_devices`, `get_audit_scope` |
+| People and training | `list_team_members`, `list_waiting_on_people`, `list_training`, `list_training_modules`, `list_training_completions` |
+| Compliance programs | `list_compliance_programs`, `list_controls`, `get_program_control`, `get_control_history`, `get_mapped_controls`, `get_control_effectiveness`, `get_peer_benchmarks`, `list_framework_requests` |
+| Evidence, policies and records | `list_evidence`, `list_policies`, `get_policy`, `list_company_documents`, `list_register_records`, `list_exercises` |
+| Readiness | `get_readiness_plan`, `get_readiness_run`, `preview_readiness_plan` |
+| Control library | `search_controls`, `get_control`, `get_related_controls`, `list_frameworks` |
 | Risk and vendors | `list_risks`, `list_vendors` |
-| Training | `list_training`, `list_training_completions` |
-| Remediation | `list_remediation_tasks`, `list_remediation_decisions`, `get_remediation_plan` |
+| Attack surface and code | `list_outside_scan`, `list_code_reviews` |
+| Remediation | `list_remediation_tasks`, `list_fix_plan_tasks`, `get_remediation_plan`, `list_remediation_decisions`, `get_decision_log`, `verify_decision_log`, `get_fix_health`, `get_fix_pause` |
+| Browser protection, Trust Center and integrations | `get_browser_protection`, `get_browser_protection_settings`, `get_trust_center_status`, `list_custom_integrations` |
 | Proposals (wait for approval in NixGuard) | `propose_fix_plan`, `propose_jira_ticket`, `propose_slack_message`, `propose_control_note`, `propose_evidence_collection` |
+
+Some tools are for workspace owners and admins only: `get_fix_health`, `get_control_effectiveness`, `verify_decision_log`, `get_browser_protection_settings` and `get_trust_center_status`. Proposals are offered only when you sign in with your NixGuard account and allow them.
 
 Prompts: `security_briefing`, `compliance_gaps`.
 
