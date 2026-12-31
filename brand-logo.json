@@ -1,0 +1,8 @@
+{
+  "$comment": "Every copy of the NixGuard logo in this repository. Written by nex-toolkit brand-assets/nixguard/logo/build.mjs; scripts/check-logo.mjs checks it.",
+  "master": "aa4664097f9a0e0aea74c7c0b396c1e4823fc9f24e1fa1cbb449da571449f95f",
+  "files": {
+    "icon.png": "81fba86f49d775aaa9c79d130ad102a1b40b3bc484fb0727504732ea83f68c57"
+  },
+  "allowed": {}
+}
